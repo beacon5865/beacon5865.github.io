@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水牛电影免费观看_高清影视在线观看指南_水牛电影网使用攻略</title>
+<meta name="description" content="水牛电影免费观看专注高清影视在线观看，提供水牛电影网使用指南、热门影片推荐与观影技巧，帮助影迷快速找到想看的电影与剧集。">
+<meta name="keywords" content="水牛电影免费观看,水牛电影网,高清影视在线观看">
+<link rel="canonical" href="https://www.shuiNiumovie.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134c60;
+  --brand-light:#3f9fbf;
+  --accent:#e8a33d;
+  --ink:#1c2a30;
+  --ink-soft:#4a5a62;
+  --bg:#f3f7f9;
+  --card:#ffffff;
+  --line:#d9e4e9;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,76,96,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand-light);text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.08rem,1.9vw,1.28rem);color:var(--ink)}
+p{margin-bottom:.85em;color:var(--ink-soft)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:nowrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--brand-dark);white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;flex-wrap:wrap}
+nav.main a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.searchbox{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:.15rem .25rem .15rem .8rem}
+.searchbox input{border:0;outline:0;font-size:.9rem;width:10.5rem;background:transparent;color:var(--ink)}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .85rem;font-size:.85rem;cursor:pointer}
+.searchbox button:hover{background:var(--brand-dark)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;color:var(--brand-dark);font-size:1.1rem}
+@media (max-width:920px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .burger{display:block;order:3}
+  .searchbox{display:none}
+  .nav-bar{position:relative;justify-content:space-between}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 85% -10%,rgba(63,159,191,.25),transparent),
+    linear-gradient(160deg,#eaf4f8 0%,#f3f7f9 55%,#e7f1f5 100%);
+  padding:clamp(2rem,6vw,4.2rem) 0 clamp(1.6rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);color:var(--brand-dark);margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(.98rem,1.8vw,1.1rem);max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-block;border-radius:999px;padding:.62rem 1.35rem;font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-light)}
+.btn-ghost:hover{background:#eaf4f8;text-decoration:none}
+.hero-figure{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line)}
+.hero-figure figcaption{padding:.75rem 1rem;font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.4rem;list-style:none}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+
+/* generic section */
+section.block{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.6rem}
+.sec-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px}
+.sec-head p{margin-top:.5rem}
+
+/* highlight cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media (max-width:880px){.grid-3{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;transition:.22s;box-shadow:0 2px 8px rgba(19,76,96,.04)}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.93rem;margin-bottom:.6rem}
+.card .meta{font-size:.82rem;color:var(--brand);font-weight:700}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+@media (max-width:880px){.feature{grid-template-columns:1fr}}
+.feature ul{list-style:none;display:grid;gap:.75rem}
+.feature li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.94rem;color:var(--ink-soft)}
+.feature li strong{color:var(--brand-dark);display:block;margin-bottom:.15rem}
+
+/* filter + list */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.38rem .95rem;font-size:.86rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.movie-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:980px){.movie-list{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.movie-list{grid-template-columns:1fr}}
+.movie{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.movie:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.movie .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfeaf0}
+.movie .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.movie:hover .thumb img{transform:scale(1.05)}
+.movie .body{padding:.9rem 1rem 1.1rem;flex:1;display:flex;flex-direction:column}
+.movie .body h3{font-size:1.02rem;margin-bottom:.3rem}
+.movie .body p{font-size:.88rem;flex:1}
+.movie .row{display:flex;align-items:center;gap:.6rem;margin-top:.55rem}
+.like-btn,.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.8rem;padding:.25rem .7rem;cursor:pointer;color:var(--ink-soft);transition:.18s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.on{background:#fdeede;border-color:var(--accent);color:#a8681a;font-weight:700}
+.fav-btn.on{background:#e6f2f7;border-color:var(--brand-light);color:var(--brand-dark);font-weight:700}
+.tags{font-size:.78rem;color:var(--brand);margin-left:auto;font-weight:700}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-size:1.1rem;transition:.2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.92rem;margin:0}
+
+/* about / comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-box h3{margin-bottom:.6rem}
+.comment-toggle{display:inline-flex;align-items:center;gap:.4rem;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;font-weight:700;cursor:pointer}
+.comment-toggle:hover{background:var(--brand-dark)}
+.comment-panel{display:none;margin-top:1rem;gap:.7rem;flex-direction:column}
+.comment-panel.show{display:flex}
+.cmt{display:flex;gap:.7rem;background:var(--bg);border-radius:10px;padding:.7rem .85rem}
+.cmt .avatar{width:36px;height:36px;border-radius:50%;flex:none;background:linear-gradient(135deg,var(--brand-light),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.85rem}
+.cmt b{font-size:.88rem;color:var(--brand-dark)}
+.cmt p{font-size:.88rem;margin:.1rem 0 0}
+
+/* quote strip */
+.strip{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center}
+.strip h2{color:#fff}
+.strip p{color:#dceef6}
+.strip .btn-ghost{background:transparent;color:#fff;border-color:#9fd0e2}
+.strip .btn-ghost:hover{background:rgba(255,255,255,.14)}
+@media (max-width:760px){.strip{grid-template-columns:1fr}}
+
+footer.site{background:#0f3947;color:#c8dde7;padding:2.4rem 0 1.4rem;margin-top:1rem}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){footer.site .fgrid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer.site a{color:#c8dde7;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;display:grid;gap:.35rem}
+footer.site .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9dc1cd}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+.copy-link{background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer}
+.copy-link:hover{background:rgba(255,255,255,.14)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="水牛电影免费观看首页">
+      <span class="mark" aria-hidden="true">水</span>水牛电影免费观看
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#picks">热片推荐</a></li>
+        <li><a href="#tips">画质技巧</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">影迷讨论</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="searchbox">
+        <input id="search" type="search" placeholder="搜索影片或类型" aria-label="搜索影片或类型">
+        <button id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清影视在线观看 · 影迷专属指南</span>
+        <h1>水牛电影免费观看，让每一部好片都<em>看得清、找得到</em></h1>
+        <p class="lead">这里是围绕「水牛电影免费观看」整理的观影信息主页：从水牛电影网的栏目结构、片单挑选方法，到高清影视在线观看的画质与设备建议，帮你在碎片时间里更快找到想看的电影。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">查看热片推荐</a>
+          <a class="btn btn-ghost" href="#guide">了解观影指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1,200+</strong><span>整理影片条目</span></li>
+          <li><strong>18 类</strong><span>题材分类导航</span></li>
+          <li><strong>4K</strong><span>高清画质建议</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，水牛电影免费观看高清观影场景" width="900" height="600" loading="eager">
+        <figcaption>水牛电影免费观看聚焦高清影视在线观看体验，从选片到播放一次讲清。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台简介</span>
+        <h2>认识水牛电影网：一个围绕片单与观影习惯的内容阵地</h2>
+        <p>「水牛电影免费观看」不只是一个搜索词，它代表了一群影迷对“打开就能看、看了不后悔”的朴素期待。水牛电影网以此为出发点，把影片资料、题材分类、画质选择与设备适配整合在同一个浏览路径里，让电影、剧集与纪录片各自有清晰的入口。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>片单先行，减少犹豫</h3>
+          <p>水牛电影免费观看把片单当作第一入口：新上线、口碑稳、适合全家看、适合深夜独赏，都按场景拆好。你无需在大量列表里反复翻找，浏览三分钟就能锁定一部。</p>
+          <span class="meta">场景化片单</span>
+        </article>
+        <article class="card">
+          <h3>资料齐全，判断更快</h3>
+          <p>每部影片标注年份、时长、题材与画质档位，简介控制在两百字以内并保留关键信息。水牛电影网希望你在点开播放之前，就知道这部片子是不是你要的类型。</p>
+          <span class="meta">信息透明</span>
+        </article>
+        <article class="card">
+          <h3>画质与网络兼顾</h3>
+          <p>高清影视在线观看最怕卡顿。平台提供从流畅到 4K 的多档建议，并给出不同宽带环境下的选择参考，用稳定的播放体验代替盲目追求最高清。</p>
+          <span class="meta">多档画质</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <div class="sec-head">
+            <span class="tag">观影指南</span>
+            <h2>水牛电影免费观看的四步使用法</h2>
+            <p>第一次接触水牛电影网，不必急着记按钮位置。按照下面四步走，基本能在两分钟内完成从“想看片”到“开始看”的完整流程。</p>
+          </div>
+          <ul>
+            <li><strong>第一步：按题材定位</strong>悬疑、喜剧、科幻、家庭、纪实各有分区，先确定大方向再浏览小类。</li>
+            <li><strong>第二步：核对影片信息</strong>看年份、时长与简介，避免打开后发现类型不合口味。</li>
+            <li><strong>第三步：选择画质档位</strong>移动网络建议流畅或高清，家庭宽带可尝试超清以上。</li>
+            <li><strong>第四步：善用收藏与搜索</strong>把想看的影片加入收藏，下次通过搜索关键词快速回到这里。</li>
+          </ul>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="客厅电视播放电影画面，水牛电影免费观看家庭观影指南" width="900" height="600" loading="lazy">
+          <figcaption>水牛电影网建议根据设备与网络选择合适画质，观看更顺畅。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">热片推荐</span>
+        <h2>本周水牛电影免费观看片单精选</h2>
+        <p>下面这些条目按题材归类，方便你按心情挑选。点击标签可以筛选，点亮“想看”记录你的兴趣，方便下次继续浏览。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="剧情">剧情</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="喜剧">喜剧</button>
+        <button class="chip" data-cat="科幻">科幻</button>
+        <button class="chip" data-cat="纪实">纪实</button>
+      </div>
+      <div class="movie-list" id="movieList">
+        <article class="movie" data-cat="剧情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=65" alt="雨夜城市街景，剧情片水牛电影免费观看推荐" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>长夜来信</h3>
+            <p>一封迟到十年的信，把三座城市里的人重新连在一起。节奏舒缓，适合安静夜晚慢慢看完。</p>
+            <div class="row">
+              <button class="like-btn" aria-pressed="false">👍 <span>86</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <span class="tags">剧情</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=65" alt="昏暗走廊与灯光，悬疑片水牛电影网推荐" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>回声档案</h3>
+            <p>调查员在小镇旧档案馆里发现异常记录，线索一环接一环，适合喜欢推理过程的观众。</p>
+            <div class="row">
+              <button class="like-btn" aria-pressed="false">👍 <span>142</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <span class="tags">悬疑</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="喜剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=700&q=65" alt="朋友聚会欢笑场景，喜剧片高清影视在线观看" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>合租三十六计</h3>
+            <p>三个性格迥异的年轻人挤进一套老房子，日常摩擦变成密集笑点，轻松下饭不费脑。</p>
+            <div class="row">
+              <button class="like-btn" aria-pressed="false">👍 <span>210</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <span class="tags">喜剧</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="科幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=65" alt="星空与航天器，科幻片水牛电影免费观看" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第九次轨道</h3>
+            <p>空间站失联后，地面团队用九次尝试重建通讯。视觉干净，科技设定克制可信。</p>
+            <div class="row">
+              <button class="like-btn" aria-pressed="false">👍 <span>167</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <span class="tags">科幻</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="纪实">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=65" alt="自然山川航拍画面，纪实片水牛电影网推荐" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>河岸四季</h3>
+            <p>跟拍一条河流的春夏秋冬，记录沿岸居民的生活变化。画面舒展，适合大屏观看。</p>
+            <div class="row">
+              <button class="like-btn" aria-pressed="false">👍 <span>73</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <span class="tags">纪实</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="剧情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=65" alt="影院放映机光束，剧情片高清影视在线观看" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>掌灯人</h3>
+            <p>老放映员守着一间即将关闭的影院，与常客们逐一道别。情感克制，收尾有余味。</p>
+            <div class="row">
+              <button class="like-btn" aria-pressed="false">👍 <span>95</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <span class="tags">剧情</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的影片，换个题材试试，或使用上方搜索框输入片名关键词。</p>
+    </div>
+  </section>
+
+  <section class="block" id="tips" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">画质技巧</span>
+        <h2>高清影视在线观看：把每一帧都看舒服</h2>
+        <p>很多人以为“越清晰越好”，其实画面是否舒适取决于屏幕尺寸、观看距离与网络稳定度三者的配合。水牛电影免费观看整理了几条通用建议。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>手机与平板</h3>
+          <p>屏幕较小的设备上，高清档位通常已经足够，更高的分辨率在视觉上提升有限，反而增加流量与解码压力。通勤时建议优先保证连续播放。</p>
+        </article>
+        <article class="card">
+          <h3>电视与投影</h3>
+          <p>55 英寸以上的屏幕，超清与 4K 的差异会明显体现，尤其是夜景与自然风光片段。投影设备要注意环境光，白天观看建议拉上窗帘。</p>
+        </article>
+        <article class="card">
+          <h3>网络与缓存</h3>
+          <p>播放前预留几秒缓冲，避免刚开场就卡顿。家庭多设备同时在线时，可以暂时调低其他设备的下载任务，把带宽留给正在播放的影片。</p>
+        </article>
+        <article class="card">
+          <h3>声音同样重要</h3>
+          <p>对白丰富的剧情片，建议使用耳机或外接音响，避免手机外放音量不足导致漏听关键台词，悬疑片的氛围感也更容易被还原。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于水牛电影免费观看的常见问题</h2>
+        <p>整理影迷最常问的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水牛电影免费观看适合哪些设备？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>常见的手机、平板、笔记本与智能电视浏览器都能正常浏览页面内容。观看体验方面，屏幕越大越建议选择更高画质，并尽量使用稳定的无线网络。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的影片类型？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>可以在本页片单区域使用题材标签筛选，也可以在导航栏的搜索框输入片名或类型关键词。两种方式都支持即时反馈，方便你缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">画质档位应该如何选择？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>移动网络下优先选择流畅或高清，保证播放不中断；家庭宽带观看大屏时可以尝试超清或 4K。画质以观看舒适为准，不必一味追求最高档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的影片下次还能找到吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>在片单中点击收藏后按钮会保留选中状态，便于你辨识已经关注的影片。再次浏览同一页面时，可以结合题材筛选与搜索快速回到目标条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面内容多久更新一次？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>片单与观影建议会按周整理，热门题材和新上线条目会优先补充。影迷讨论区的留言也会定期汇总，作为下一期片单的参考方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="talk">
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <h2>把你的观影体验留在水牛电影免费观看</h2>
+          <p>看完一部片子，总有一两句想说的话。影迷讨论区用于分享片单感受、画质体验与选片心得，理性交流，尊重不同口味。</p>
+        </div>
+        <div>
+          <button class="copy-link" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+
+      <div class="comment-box" style="margin-top:1.4rem">
+        <h3>影迷讨论精选</h3>
+        <div class="cmt"><div class="avatar">影</div><div><b>南岸影迷</b><p>按场景挑片这个方法很好用，上周片单里那部剧情片节奏慢但很耐看，适合深夜。</p></div></div>
+        <div class="cmt" style="margin-top:.6rem"><div class="avatar">牛</div><div><b>水牛常客</b><p>家里投影看纪实片效果不错，画质建议里提到环境光，确实比我之前随手放清晰。</p></div></div>
+        <button class="comment-toggle" id="cmtToggle" aria-expanded="false" aria-controls="cmtPanel">展开更多讨论</button>
+        <div class="comment-panel" id="cmtPanel">
+          <div class="cmt"><div class="avatar">夜</div><div><b>夜航船</b><p>悬疑片单里的线索铺得比较扎实，看完还能和家里人讨论，算是片单推荐里比较惊喜的一部。</p></div></div>
+          <div class="cmt"><div class="avatar">小</div><div><b>小屏观众</b><p>手机看剧一直用高清档，流量控制得住，缓冲也快，建议通勤党参考平台给的档位建议。</p></div></div>
+          <div class="cmt"><div class="avatar">木</div><div><b>木木</b><p>希望下一期多整理一些适合全家一起看的喜剧，周末晚上用得上。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>水牛电影免费观看</h3>
+        <p style="color:#a9cbd8;font-size:.9rem">以片单与观影指南为核心的内容主页，围绕水牛电影网、高清影视在线观看与选片技巧持续整理，帮助影迷用更少的时间找到更合适的影片。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#picks">热片推荐</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#top">水牛电影免费观看</a></li>
+          <li><a href="#guide">水牛电影网使用指南</a></li>
+          <li><a href="#tips">高清影视在线观看</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 水牛电影免费观看 · 内容整理与观影信息分享</span>
+      <span>本页内容为观影指南与片单整理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"水牛电影免费观看",
+      "alternateName":"水牛电影网",
+      "url":"https://www.shuiNiumovie.example/",
+      "description":"水牛电影免费观看专注高清影视在线观看指南，整理片单、观影技巧与常见问题。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"水牛电影免费观看",
+      "description":"围绕水牛电影网与高清影视在线观看整理的观影内容主页。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=920){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 题材筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var movies=document.querySelectorAll('#movieList .movie');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+  function applyFilter(){
+    var kw=(document.getElementById('search').value||'').trim().toLowerCase();
+    var visible=0;
+    movies.forEach(function(m){
+      var catOk=currentCat==='all'||m.getAttribute('data-cat')===currentCat;
+      var txt=m.textContent.toLowerCase();
+      var kwOk=!kw||txt.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      m.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var kw=document.getElementById('search').value.trim();
+    if(kw)toast('已按「'+kw+'」筛选片单');
+  });
+  document.getElementById('search').addEventListener('keyup',function(e){
+    if(e.key==='Enter'){applyFilter();}
+    else if(this.value===''){applyFilter();}
+  });
+  document.getElementById('search').addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      var on=btn.classList.toggle('on');
+      span.textContent=on?n+1:n-1;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+      toast(on?'已加入收藏，下次可优先查看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论展开 */
+  var cmtToggle=document.getElementById('cmtToggle');
+  var cmtPanel=document.getElementById('cmtPanel');
+  cmtToggle.addEventListener('click',function(){
+    var show=cmtPanel.classList.toggle('show');
+    cmtToggle.setAttribute('aria-expanded',show?'true':'false');
+    cmtToggle.textContent=show?'收起讨论':'展开更多讨论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    var done=function(){toast('链接已复制，可分享给影迷朋友');};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback(url,done);});
+    }else{
+      fallback(url,done);
+    }
+  });
+  function fallback(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');cb();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
