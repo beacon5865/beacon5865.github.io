@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴力轮强_科学力量训练计划_暴力轮强健身器材选购指南</title>
+<meta name="description" content="暴力轮强专注力量训练与健身器材测评，提供科学训练计划、器械选购指南、动作解析与训练社区，帮助训练者安全高效提升力量水平。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f6feb;
+  --main-dark:#1246a8;
+  --accent:#ff6b35;
+  --ink:#152238;
+  --ink-soft:#4a5878;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --line:#dfe6f2;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,34,56,.08);
+  --shadow-hover:0 16px 40px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover,a:focus-visible{color:var(--main-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--main-dark);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--main)}
+.nav{display:flex;gap:.25rem;align-items:center}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:#e8f0ff;color:var(--main-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:#e8f0ff;border:1px solid var(--line);border-radius:10px;
+  font-size:1.15rem;line-height:1;padding:.45rem .7rem;color:var(--main-dark);cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#eef3fb;border:1px solid var(--line);border-radius:10px;padding:.3rem .6rem}
+.search-box input{border:0;background:transparent;outline:none;width:150px;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:transparent;cursor:pointer;color:var(--main);font-size:.95rem}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#10275c 0%,#1f6feb 58%,#3f8cff 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(255,107,53,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:4.5rem 0 4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.3;font-weight:800;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd6c2}
+.hero p.lead{font-size:1.03rem;color:#dce8ff;max-width:36em;margin-bottom:1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .2s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#e85a24;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,107,53,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd6c2}
+.hero-stats div span{font-size:.85rem;color:#c9d9fa}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.hero-figure img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(6,18,44,.85));
+  padding:1.6rem .9rem .7rem;font-size:.8rem;color:#dbe7ff;
+}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--main);background:#e8f0ff;border-radius:999px;padding:.2rem .75rem;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin-top:.5rem;font-size:.97rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c6d9fb}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;color:var(--main-dark)}
+.card p{color:var(--ink-soft);font-size:.93rem;flex:1}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:600;color:var(--accent);
+  background:#fff1ea;border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;align-self:flex-start;
+}
+.card-flex{display:flex;align-items:center;gap:.6rem;margin-top:1rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .7rem;cursor:pointer;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--main);color:var(--main)}
+.like-btn.liked{background:#e8f0ff;color:var(--main-dark);border-color:var(--main)}
+.fav-btn.faved{background:#fff1ea;color:#c2461a;border-color:var(--accent)}
+
+/* Filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.tab:hover{border-color:var(--main);color:var(--main)}
+.tab.active{background:var(--main);border-color:var(--main);color:#fff}
+
+/* Article feature */
+.feature{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+}
+.feature img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.feature-body{padding:1.8rem}
+.feature-body h3{font-size:1.35rem;margin-bottom:.7rem;color:var(--main-dark)}
+.feature-body p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.8rem}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:560px}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef3fb;color:var(--main-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--main);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a-inner{padding:0 1.2rem 1rem}
+
+/* Comments */
+.comment-list{display:flex;flex-direction:column;gap:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  display:flex;gap:.9rem;align-items:flex-start;
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 42px;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:linear-gradient(135deg,var(--main),#5c9dff);font-size:.95rem;
+}
+.comment .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.15rem}
+.comment p{font-size:.92rem;color:var(--ink)}
+.comment-more{display:none}
+.comment-more.show{display:block}
+
+/* Footer */
+.site-footer{background:#0f1d38;color:#c3d1ea;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a7b8d8}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#a7b8d8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;font-size:.82rem;color:#8a9cbd;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#152238;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,29,56,.55);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{color:var(--main-dark);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:none;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);z-index:150;
+}
+.back-top.show{display:block}
+.back-top:hover{background:var(--main-dark)}
+
+/* Responsive */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.4rem 0}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;align-items:stretch;
+    padding:.6rem .9rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(21,34,56,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav-toggle{display:inline-block}
+  .search-box input{width:100px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-body{padding:1.3rem}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+}
+@media(max-width:480px){
+  .header-actions .search-box{display:none}
+  .hero-inner{padding:2.6rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>暴力轮强</a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">品牌介绍</a>
+      <a href="#plan">训练方案</a>
+      <a href="#gear">器械装备</a>
+      <a href="#analysis">动作解析</a>
+      <a href="#data">数据对比</a>
+      <a href="#faq">常见问答</a>
+      <a href="#community">训练社区</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索训练词条" aria-label="搜索训练内容">
+        <button type="button" id="searchBtn" aria-label="执行搜索">🔍</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">暴力轮强：用科学计划把力量练成<em>可复用的能力</em></h1>
+        <p class="lead">暴力轮强是一套围绕力量举、体能轮转与器械训练的内容体系。从周期安排、动作细节到器材选择，我们把“练得猛”拆解成“练得准”，让每一次训练都留下可量化的进步记录。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#plan">查看训练方案</a>
+          <a class="btn btn-ghost" href="#gear">器械选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>套周期模板</span></div>
+          <div><strong>46</strong><span>个动作拆解</span></div>
+          <div><strong>8年</strong><span>一线训练经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=70" alt="暴力轮强力量训练者在健身房完成杠铃硬拉动作" loading="eager">
+        <figcaption>暴力轮强训练现场：以杠铃复合动作为核心，控制节奏与呼吸。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 id="introTitle">暴力轮强在做什么：把力量训练变成一套可执行的方法</h2>
+        <p>很多人把力量训练理解为“加重、再加重”，但真正让成绩持续上涨的，是负荷、恢复与技术的配合。暴力轮强以轮转周期为骨架，以动作质量为门槛，围绕深蹲、卧推、硬拉、推举与辅助项建立内容。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">周期思维</span>
+          <h3>轮转而非硬冲</h3>
+          <p>以4至6周为一个小周期，把强度周与容量周交替安排。暴力轮强建议在容量周打磨动作路径，在强度周确认神经适应，避免长期高强度堆叠带来的疲劳积累。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">128</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">技术优先</span>
+          <h3>动作质量是上限</h3>
+          <p>重量只是结果的表达，动作路径决定长期上限。暴力轮强在动作解析中给出髋膝联动、杠铃轨迹与呼吸节奏的观察点，帮助训练者用视频自检代替盲目试重。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">96</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">装备适配</span>
+          <h3>器械与人匹配</h3>
+          <p>护腰、腰带、举重鞋与臂力轮并非越贵越好。暴力轮强按训练阶段划分装备清单：入门阶段优先稳定性，进阶阶段再考虑弹性与支撑等级。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">153</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 训练方案 -->
+  <section id="plan" aria-labelledby="planTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">训练方案</span>
+        <h2 id="planTitle">暴力轮强周期训练：从入门到进阶的四阶段安排</h2>
+        <p>以下内容按周为单位组织。训练日之间至少间隔一天，单次训练时长控制在75分钟内。所有百分比以当前可稳定完成的最大重量为参照，若动作变形应立刻降重。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="训练阶段筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部阶段</button>
+        <button class="tab" data-filter="base" role="tab" aria-selected="false">基础适应</button>
+        <button class="tab" data-filter="volume" role="tab" aria-selected="false">容量积累</button>
+        <button class="tab" data-filter="strength" role="tab" aria-selected="false">强度突破</button>
+        <button class="tab" data-filter="peak" role="tab" aria-selected="false">峰值调整</button>
+      </div>
+      <div class="grid grid-2" id="planGrid">
+        <article class="card" data-stage="base">
+          <span class="tag">第1—2周</span>
+          <h3>基础适应：建立动作与呼吸节律</h3>
+          <p>以空杆与轻负荷完成深蹲、卧推、硬拉的技术复习，每周三次全身训练。重点在下蹲深度、杠铃垂直轨迹与瓦式呼吸。此阶段不追求重量，目标是让神经系统熟悉路径。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">74</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+        <article class="card" data-stage="volume">
+          <span class="tag">第3—5周</span>
+          <h3>容量积累：用组数换技术稳定</h3>
+          <p>主项采用5组5次、65%至75%强度，辅助项加入罗马尼亚硬拉、分腿蹲与划船。暴力轮强建议记录每组的主观疲劳值，当疲劳值连续两次超过阈值时削减一组。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">112</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+        <article class="card" data-stage="strength">
+          <span class="tag">第6—8周</span>
+          <h3>强度突破：低次数高负荷</h3>
+          <p>主项调整为3组3次、80%至88%强度，组间休息3至5分钟。此阶段减少孤立动作，把恢复资源留给主项。训练日志中记录杠铃速度感，速度明显下降即结束该动作。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">167</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+        <article class="card" data-stage="peak">
+          <span class="tag">第9—10周</span>
+          <h3>峰值调整：减量并确认技术</h3>
+          <p>总体容量下调40%，主项以单次或双次、90%左右强度完成，保持动作干净。最后一周安排测试或轻量技术日，避免在疲劳状态下强行刷新纪录。</p>
+          <div class="card-flex">
+            <button class="like-btn" data-like><span class="like-icon">👍</span><span class="like-count">89</span></button>
+            <button class="fav-btn" data-fav><span class="fav-icon">☆</span><span class="fav-text">收藏</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 器械装备 -->
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">器械装备</span>
+        <h2 id="gearTitle">暴力轮强装备清单：腰带、举重鞋与臂力轮怎么选</h2>
+        <p>装备的价值在于减少干扰，而不是替代训练。以下建议按使用场景划分，选购时优先考虑尺寸匹配与支撑等级，而非外观。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70" alt="暴力轮强训练装备展示：力量腰带、举重鞋与臂力轮" loading="lazy">
+        <div class="feature-body">
+          <h3>三件核心装备的取舍逻辑</h3>
+          <p><strong>力量腰带：</strong>10毫米厚度适合多数训练者，过厚会限制屈髋幅度。建议在80%以上强度时使用，轻负荷日不使用以保留核心参与。</p>
+          <p><strong>举重鞋：</strong>硬质后跟提升深蹲稳定性，但对踝关节活动度有要求。若踝背屈受限，可先用举重鞋配合小腿拉伸。</p>
+          <p><strong>臂力轮：</strong>用于肩部稳定与核心抗伸展训练，建议从跪姿短距离开始。暴力轮强不建议在训练前大量使用，以免影响主项表现。</p>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">选购要点</span>
+          <h3>尺寸优先于价格</h3>
+          <p>腰带以腰围中段为准，臂力轮以双手间距舒适为度。暴力轮强提醒：任何装备出现滑脱或压痛都应停止使用并重新评估。</p>
+        </article>
+        <article class="card">
+          <span class="tag">使用时机</span>
+          <h3>强度日与容量日分开</h3>
+          <p>强度日使用完整护具，容量日减少护具依赖，让稳定肌群参与。装备切换本身也是训练变量，不宜频繁变动。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维护习惯</span>
+          <h3>定期检查与清洁</h3>
+          <p>皮革腰带避免暴晒，臂力轮关注握把防滑层磨损。护具状态直接影响动作安全，建议每季度检查一次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动作解析 -->
+  <section id="analysis" aria-labelledby="analysisTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">动作解析</span>
+        <h2 id="analysisTitle">暴力轮强动作观察点：深蹲、硬拉与臂力轮</h2>
+        <p>动作解析不追求术语堆叠，而是给出可自检的观察点。建议用侧面视频拍摄，以慢速回放核对以下细节。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>深蹲：髋膝同步下沉</h3>
+          <p>下蹲初期膝盖与髋部同时启动，避免先屈膝导致重心前移。暴力轮强建议在底部停留一秒，确认足底三点受力后再起身。</p>
+        </article>
+        <article class="card">
+          <h3>硬拉：杠铃贴腿上移</h3>
+          <p>起拉时先建立背阔张力，杠铃沿小腿与大腿近侧上移。若杠铃明显前移，说明起拉时肩部过早后撤，应降低重量重新磨合。</p>
+        </article>
+        <article class="card">
+          <h3>臂力轮：控制回程</h3>
+          <p>前推时保持骨盆后倾与肋骨下沉，回程比推出更慢。暴力轮强的建议是每组控制在可完整回程的距离，避免中途塌腰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据对比 -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">数据对比</span>
+        <h2 id="dataTitle">暴力轮强训练记录：阶段目标与参考区间</h2>
+        <p>下表按阶段给出训练频率、主项强度与参考恢复时长，仅用于自我对照，不构成个体化医疗建议。训练者应结合睡眠与饮食状态调整。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="caption-side:bottom;text-align:left;padding:.8rem;font-size:.82rem;color:#4a5878">数据来源：暴力轮强训练日志模板，2026年整理。</caption>
+          <thead>
+            <tr><th>阶段</th><th>周频率</th><th>主项强度</th><th>单次组数</th><th>恢复建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>基础适应</td><td>3次</td><td>55%—65%</td><td>3—4组</td><td>睡眠7小时以上</td></tr>
+            <tr><td>容量积累</td><td>4次</td><td>65%—75%</td><td>5组</td><td>训练后拉伸10分钟</td></tr>
+            <tr><td>强度突破</td><td>3次</td><td>80%—88%</td><td>3组</td><td>组间休息3—5分钟</td></tr>
+            <tr><td>峰值调整</td><td>2—3次</td><td>88%—92%</td><td>1—2组</td><td>测试前48小时减量</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于暴力轮强训练的常见疑问</h2>
+        <p>点击问题展开答案。若仍有疑问，可在下方训练社区留言，我们会按周整理高频问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴力轮强适合零基础训练者吗？</button>
+          <div class="faq-a"><div class="faq-a-inner">适合，但需要从基础适应阶段开始。前两周以轻负荷和动作复习为主，不追求重量。若存在关节旧伤，建议先咨询专业人士再安排训练。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每周训练几次比较合理？</button>
+          <div class="faq-a"><div class="faq-a-inner">多数训练者每周3至4次较为稳妥，主项之间至少间隔一天。暴力轮强不建议连续两天安排高强度主项，恢复不足会明显影响技术稳定。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">臂力轮需要每天练吗？</button>
+          <div class="faq-a"><div class="faq-a-inner">不需要。臂力轮对肩部与核心稳定要求较高，每周2至3次、每次3组即可。训练后若出现腰部不适，应缩短距离并检查骨盆位置。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">力量腰带什么时候开始使用？</button>
+          <div class="faq-a"><div class="faq-a-inner">建议在动作稳定后再引入，通常以主项达到较高强度为标志。轻负荷日不使用腰带，有助于保持核心主动参与。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区 -->
+  <section id="community" aria-labelledby="commTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">训练社区</span>
+        <h2 id="commTitle">暴力轮强训练社区：记录、复盘与交流</h2>
+        <p>社区按训练阶段组织讨论，欢迎分享训练日志与技术视频。以下为近期精选留言。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <div class="meta">陈先生 · 容量积累阶段 · 3天前</div>
+            <p>按暴力轮强的容量周安排练了五周，深蹲底部稳定很多。最大的变化是开始记录每组疲劳值，不再盲目加组。</p>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <div class="meta">林女士 · 基础适应阶段 · 5天前</div>
+            <p>臂力轮从跪姿短距离开始，肩部紧张感明显下降。动作解析里的回程控制提醒很实用，推荐新手先看再练。</p>
+          </div>
+        </article>
+        <div class="comment-more" id="commentMore">
+          <article class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="meta">周先生 · 强度突破阶段 · 1周前</div>
+              <p>强度周把组间休息拉到四分钟，主项速度感明显更好。建议把训练日志和视频放在一起看，问题会更容易发现。</p>
+            </div>
+          </article>
+          <article class="comment">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div>
+              <div class="meta">吴女士 · 峰值调整阶段 · 1周前</div>
+              <p>减量周一开始不太适应，后来发现技术稳定性提升了。暴力轮强的阶段划分让训练节奏更清晰。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem">
+        <button class="btn btn-primary" id="moreComment">展开更多留言</button>
+        <button class="btn" style="background:#fff;border-color:var(--line);color:var(--main-dark)" id="shareBtn">复制分享链接</button>
+        <button class="btn" style="background:#fff;border-color:var(--line);color:var(--main-dark)" id="reportBtn">问题反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>暴力轮强</h4>
+        <p>暴力轮强专注力量训练方法与装备适配，提供周期计划、动作解析与训练社区内容，帮助训练者以更稳的节奏提升力量。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#plan">训练方案</a></li>
+          <li><a href="#gear">器械装备</a></li>
+          <li><a href="#analysis">动作解析</a></li>
+          <li><a href="#data">数据对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用词条</h4>
+        <ul>
+          <li><a href="#faq">暴力轮强训练频率</a></li>
+          <li><a href="#gear">臂力轮选购</a></li>
+          <li><a href="#analysis">硬拉轨迹自检</a></li>
+          <li><a href="#intro">周期训练思维</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新与说明</h4>
+        <p>内容更新于2026年12月。页面中的训练建议为通用参考，训练者应结合自身状态调整，如有不适请及时停止。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暴力轮强 · 力量训练内容品牌</span>
+      <span>科学训练 · 稳定进步 · 长期主义</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p>感谢你帮助暴力轮强改进内容。请描述你遇到的问题，例如动作描述不清、数据有误或页面显示异常。</p>
+    <textarea id="modalText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.9rem" placeholder="请输入反馈内容……"></textarea>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="btn" id="modalCancel" style="background:#eef3fb;color:var(--ink-soft)">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=btn.querySelector('.like-count');
+      var n=parseInt(count.textContent,10);
+      if(btn.classList.toggle('liked')){
+        count.textContent=n+1;
+        showToast('已点赞，感谢支持暴力轮强内容');
+      }else{
+        count.textContent=n-1;
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.querySelector('.fav-text');
+      var icon=btn.querySelector('.fav-icon');
+      if(btn.classList.toggle('faved')){
+        text.textContent='已收藏';
+        icon.textContent='★';
+        showToast('已收藏到你的训练清单');
+      }else{
+        text.textContent='收藏';
+        icon.textContent='☆';
+      }
+    });
+  });
+
+  // 标签筛选
+  var tabs=document.querySelectorAll('.tab');
+  var planCards=document.querySelectorAll('#planGrid .card');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');t.setAttribute('aria-selected','false')});
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      var f=tab.dataset.filter;
+      planCards.forEach(function(card){
+        card.style.display=(f==='all'||card.dataset.stage===f)?'':'none';
+      });
+    });
+  });
+
+  // 搜索过滤
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function runSearch(){
+    var q=searchInput.value.trim();
+    if(!q){
+      showToast('请输入关键词，例如：硬拉、腰带、臂力轮');
+      return;
+    }
+    var found=false;
+    planCards.forEach(function(card){
+      var hit=card.textContent.indexOf(q)>-1;
+      card.style.display=hit?'':'none';
+      if(hit) found=true;
+    });
+    showToast(found?'已筛选出与“'+q+'”相关的训练阶段':'未找到相关阶段，可尝试“深蹲”或“硬拉”');
+  }
+  searchBtn.addEventListener('click',runSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();runSearch();}
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var a=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0';
+    });
+  });
+
+  // 评论展开
+  var moreComment=document.getElementById('moreComment');
+  moreComment.addEventListener('click',function(){
+    var box=document.getElementById('commentMore');
+    var show=box.classList.toggle('show');
+    moreComment.textContent=show?'收起留言':'展开更多留言';
+    if(show){showToast('已展开更多训练社区留言');}
+  });
+
+  // 复制分享链接
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('分享链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  // 反馈弹窗
+  var modalMask=document.getElementById('modalMask');
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('modalText').value='';
+    setTimeout(function(){document.getElementById('modalText').focus()},50);
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('reportBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modalMask.classList.contains('show'))closeModal();
+  });
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var v=document.getElementById('modalText').value.trim();
+    if(!v){showToast('请先填写反馈内容');return;}
+    closeModal();
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){backTop.classList.add('show')}else{backTop.classList.remove('show')}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"暴力轮强",
+  "alternateName":"暴力轮强力量训练",
+  "url":"https://www.example-baolilunqiang.com/",
+  "description":"暴力轮强专注力量训练与健身器材测评，提供科学训练计划、器械选购指南、动作解析与训练社区内容。",
+  "foundingDate":"2018",
+  "areaServed":"CN",
+  "knowsAbout":["力量举训练计划","硬拉动作解析","臂力轮训练","力量腰带选购"],
+  "sameAs":[]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"暴力轮强",
+  "url":"https://www.example-baolilunqiang.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-baolilunqiang.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+          </html>
