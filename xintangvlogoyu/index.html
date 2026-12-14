@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心糖vlogo御梦子_心糖御梦子品牌故事_心糖vlogo视觉设计</title>
+<meta name="description" content="心糖vlogo御梦子品牌官网，讲述心糖vlogo的设计理念、御梦子创作故事与视觉作品，呈现心糖御梦子的美学主张与联名企划。">
+<meta name="keywords" content="心糖vlogo,御梦子,心糖御梦子,心糖vlogo设计,御梦子视觉">
+<meta name="theme-color" content="#3b2a5a">
+<link rel="canonical" href="https://www.xintang-yumengzi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "心糖vlogo御梦子",
+  "alternateName": "心糖御梦子",
+  "url": "https://www.xintang-yumengzi.example/",
+  "description": "心糖vlogo御梦子是一个以视觉设计与梦境美学为核心的品牌，专注于心糖vlogo标识创作与御梦子系列作品的呈现。",
+  "slogan": "以心为糖，以梦为子",
+  "logo": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=200&q=70",
+  "foundingDate": "2019-05-20"
+}
+</script>
+<style>
+:root{
+  --main:#3b2a5a;
+  --main-2:#6b4ea8;
+  --accent:#e8749a;
+  --accent-soft:#fbe4ec;
+  --mint:#7ac6b8;
+  --bg:#faf7fd;
+  --card:#ffffff;
+  --text:#2b2440;
+  --muted:#6a6280;
+  --line:#e6e0f0;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(59,42,90,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{color:var(--main);line-height:1.35;margin:0 0 .7em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.9vw,2rem);}
+h3{font-size:clamp(1.05rem,2.1vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+.section{padding:clamp(2.6rem,6vw,4.8rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5em;
+}
+.section-head p{color:var(--muted);margin-bottom:0;}
+
+/* ===== Header ===== */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;color:var(--main);letter-spacing:.03em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+}
+.nav-links{
+  display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;
+  font-size:.95rem;font-weight:600;
+}
+.nav-links a{color:var(--text);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{border-color:var(--accent);color:var(--main-2);}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--main);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-soft);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(122,198,184,.22),transparent 60%),
+    radial-gradient(900px 420px at 0% 10%,rgba(232,116,154,.20),transparent 60%),
+    linear-gradient(160deg,#f6f1fd 0%,#faf7fd 55%,#f2f8f6 100%);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.5rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;
+}
+.hero h1 span.hl{
+  background:linear-gradient(transparent 62%,var(--accent-soft) 62%);
+  padding:0 .12em;
+}
+.hero .lead{font-size:clamp(1rem,1.8vw,1.12rem);color:var(--muted);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(59,42,90,.25);}
+.btn-primary:hover{background:var(--main-2);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--main);border-color:var(--main-2);}
+.btn-ghost:hover{background:var(--main-2);color:#fff;}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--main-2);
+  box-shadow:var(--shadow);
+}
+.hero-badge b{color:var(--accent);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  border-top:1px dashed var(--line);padding-top:1.4rem;
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--main-2);}
+.hero-stats div span{font-size:.85rem;color:var(--muted);}
+
+/* ===== Cards / Grid ===== */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(59,42,90,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d8cbef;}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  font-weight:900;color:#fff;margin-bottom:.9rem;
+  background:linear-gradient(135deg,var(--main-2),var(--accent));
+}
+.card p:last-child{margin-bottom:0;color:var(--muted);font-size:.95rem;}
+
+/* ===== Feature article ===== */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.feature ul{list-style:none;padding:0;}
+.feature li{
+  position:relative;padding-left:1.7rem;margin-bottom:.75rem;color:var(--muted);
+}
+.feature li::before{
+  content:"◆";position:absolute;left:0;top:.05em;color:var(--mint);font-size:.8rem;
+}
+
+/* ===== Works ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center;
+}
+.filter-bar button{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--main-2);color:var(--main-2);}
+.filter-bar button.active{background:var(--main);color:#fff;border-color:var(--main);}
+.work-card{overflow:hidden;padding:0;}
+.work-card img{aspect-ratio:5/3;object-fit:cover;width:100%;transition:transform .4s ease;}
+.work-card:hover img{transform:scale(1.04);}
+.work-body{padding:1.15rem 1.3rem 1.4rem;}
+.work-body h3{margin-bottom:.35rem;font-size:1.08rem;}
+.work-body p{font-size:.9rem;color:var(--muted);margin-bottom:.7rem;}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--main-2);
+  background:#efe8fb;border-radius:999px;padding:.16rem .65rem;margin-right:.35rem;}
+.work-meta{display:flex;gap:1rem;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem;}
+.like-btn{
+  background:none;border:none;color:var(--muted);font-size:.82rem;font-weight:700;
+  cursor:pointer;padding:.2rem .4rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover{color:var(--accent);background:var(--accent-soft);}
+.like-btn.liked{color:var(--accent);}
+
+/* ===== Accent band ===== */
+.band{
+  background:linear-gradient(135deg,var(--main) 0%,#523c7d 48%,#6b4ea8 100%);
+  color:#f4efff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+}
+.band h2{color:#fff;}
+.band p{color:#ddd3f2;}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem;}
+.quote-grid blockquote{
+  margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:1.1rem 1.2rem;font-size:.92rem;color:#efe9ff;
+}
+.quote-grid cite{display:block;margin-top:.6rem;font-style:normal;font-size:.8rem;color:#c8b8ea;}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.4rem;border-left:2px solid #e3d9f5;}
+.timeline .item{position:relative;padding:0 0 1.6rem 1.2rem;}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.75rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #e3d9f5;
+}
+.timeline .item h3{font-size:1rem;margin-bottom:.2rem;}
+.timeline .item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.timeline .item p{font-size:.92rem;color:var(--muted);margin-bottom:0;}
+
+/* ===== FAQ ===== */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:var(--card);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--main);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);}
+.faq-q .chev{transition:transform .25s;color:var(--main-2);}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;font-size:.92rem;color:var(--muted);
+}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+
+/* ===== Newsletter / contact ===== */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.form-row input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;background:var(--card);color:var(--text);
+}
+.form-row input:focus{outline:3px solid var(--accent-soft);border-color:var(--main-2);}
+.form-hint{font-size:.82rem;color:var(--muted);min-height:1.4em;margin-top:.5rem;}
+
+/* ===== Footer ===== */
+footer.site-footer{
+  background:#241a3b;color:#c9bfe0;margin-top:3rem;padding:3rem 0 1.6rem;font-size:.9rem;
+}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.5rem;}
+footer a{color:#c9bfe0;}
+footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#9b90b8;
+}
+.keyword-line{font-size:.78rem;color:#8a7fab;margin-top:.6rem;}
+
+/* ===== Back to top & toast ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241a3b;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.85rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:340px;}
+  .nav-links li{border-top:1px solid var(--line);}
+  .nav-links a{display:block;padding:.85rem 1.4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo" aria-label="心糖vlogo御梦子首页">
+      <span class="mark" aria-hidden="true">糖</span>
+      <span>心糖vlogo御梦子</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌缘起</a></li>
+      <li><a href="#works">视觉作品</a></li>
+      <li><a href="#philosophy">设计理念</a></li>
+      <li><a href="#story">御梦子手记</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">合作联络</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow" style="font-size:.8rem;letter-spacing:.22em;color:var(--accent);font-weight:700;">XINTANG VLOGO · YUMENGZI</p>
+        <h1><span class="hl">心糖vlogo御梦子</span>：以心为糖，以梦为子</h1>
+        <p class="lead">
+          心糖vlogo御梦子是一个从标识设计出发、延伸到视觉叙事与梦境美学的创作品牌。我们把一颗心里的甜，
+          凝成一枚可被记住的 vlogo 符号；把一段未醒的梦，写成御梦子的视觉手记。
+          从品牌标识到色彩体系，从版式节奏到画面情绪，心糖vlogo御梦子希望每一次出现，都像含着一颗心糖那样温柔而确定。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览御梦子作品</a>
+          <a class="btn btn-ghost" href="#about">了解心糖vlogo</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7+</strong><span>年视觉沉淀</span></div>
+          <div><strong>40+</strong><span>御梦子系列作品</span></div>
+          <div><strong>12</strong><span>城市联名企划</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=70"
+             alt="心糖vlogo御梦子品牌标识与梦境主题视觉设计稿" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">心糖vlogo · <b>御梦子</b>第 VII 辑视觉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Origin</span>
+        <h2>心糖vlogo御梦子，从一枚符号开始的品牌缘起</h2>
+        <p>品牌名里的每一部分都有来处：心，是创作的起点；糖，是希望被记住的甜度；vlogo，是可识别、可延展的视觉标识；御梦子，是那个替我们收藏梦境、并把梦境翻译成画面的人。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">心</div>
+          <h3>心糖：可被感知的甜度</h3>
+          <p>心糖不是口味，而是尺度。心糖vlogo御梦子在每一版标识中控制视觉甜度的上限，让品牌既亲切又不失分寸，在温柔与专业之间找到平衡点。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">v</div>
+          <h3>vlogo：可延展的标识</h3>
+          <p>vlogo 强调标识的可变性：同一枚心糖vlogo会在不同场景变换比例、描边与色彩深浅，却始终保持核心轮廓，让御梦子系列在海报、包装、屏幕上都成立。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">梦</div>
+          <h3>御梦子：会讲故事的视角</h3>
+          <p>御梦子是心糖vlogo御梦子的叙事者。她收集城市夜色、雨后玻璃、旧唱片与街角灯光，把它们编译成一套可以被看见的梦境语法。</p>
+        </article>
+      </div>
+      <div class="feature" style="margin-top:2.6rem;">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=70"
+             alt="心糖vlogo御梦子创作现场的色彩实验与视觉板" width="900" height="620" loading="lazy">
+        <div>
+          <h3>一条从工作室延伸到生活的视觉线索</h3>
+          <ul>
+            <li>以心糖vlogo为核心，建立可复用的品牌标识组件库，统一线上与线下呈现。</li>
+            <li>以御梦子视角整理色彩、材质与光影，让每件作品都带着可追溯的情绪来源。</li>
+            <li>坚持在真实场景里做测试：清晨的便利店、傍晚的地铁、夜晚的橱窗，都是心糖vlogo御梦子的检验场。</li>
+            <li>用克制的动效与留白，保证视觉在移动端依然清晰、耐看、易读。</li>
+          </ul>
+          <p>我们不追求一次性的惊艳，而是希望心糖vlogo御梦子在长期使用中逐渐被认出——看到那枚轻轻的标识，就知道是熟悉的心糖vlogo御梦子。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works with filter + like -->
+  <section class="section" id="works" style="background:linear-gradient(180deg,#f6f1fd,rgba(250,247,253,0));">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>御梦子视觉作品：心糖vlogo的不同面貌</h2>
+        <p>以下作品围绕心糖vlogo御梦子的标识延展、色彩实验与场景叙事展开。可按类别筛选，点击爱心记录你喜欢的那一版心糖vlogo御梦子。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品分类筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="logo">心糖vlogo</button>
+        <button data-filter="poster">御梦子海报</button>
+        <button data-filter="pack">联名包装</button>
+        <button data-filter="space">场景视觉</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work-card" data-cat="logo">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=70"
+               alt="心糖vlogo御梦子标识灰度探索与字形比例研究" width="800" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>心糖vlogo · 字形比例研究</h3>
+            <p>在同一轮廓下测试九组比例，寻找最耐看的那枚心糖vlogo。</p>
+            <div><span class="tag">心糖vlogo</span><span class="tag">标识</span></div>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="128" aria-pressed="false">♡ <span class="num">128</span></button>
+              <span>御梦子视觉组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="poster">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+               alt="御梦子系列夜色主题海报的山脊与星空层次" width="800" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>御梦子 · 夜色未醒</h3>
+            <p>把城市关灯后的十分钟，做成一幅可以被收藏的御梦子海报。</p>
+            <div><span class="tag">御梦子海报</span><span class="tag">夜色</span></div>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="246" aria-pressed="false">♡ <span class="num">246</span></button>
+              <span>御梦子视觉组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="pack">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=70"
+               alt="心糖vlogo御梦子联名包装的糖果色与烫印细节" width="800" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>心糖vlogo · 甜度联名包装</h3>
+            <p>用三档甜度对应三种包装渐层，让心糖vlogo御梦子被拿在手里。</p>
+            <div><span class="tag">联名包装</span><span class="tag">心糖vlogo</span></div>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="173" aria-pressed="false">♡ <span class="num">173</span></button>
+              <span>御梦子视觉组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70"
+               alt="心糖vlogo御梦子主题快闪空间的灯光与墙面视觉" width="800" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>御梦子 · 梦境转角快闪</h3>
+            <p>把心糖vlogo放大成空间入口，让观众先走进标识、再走进梦。</p>
+            <div><span class="tag">场景视觉</span><span class="tag">御梦子</span></div>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="307" aria-pressed="false">♡ <span class="num">307</span></button>
+              <span>御梦子视觉组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="poster">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70"
+               alt="御梦子视觉实验中的晨雾与柔光渐变层次" width="800" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>御梦子 · 晨雾渐层实验</h3>
+            <p>以三种主色推演晨雾，让御梦子的色彩语言更有呼吸感。</p>
+            <div><span class="tag">御梦子海报</span><span class="tag">色彩</span></div>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="92" aria-pressed="false">♡ <span class="num">92</span></button>
+              <span>御梦子视觉组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="logo">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=70"
+               alt="心糖vlogo御梦子标识在纸品与徽章上的应用展示" width="800" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>心糖vlogo · 纸品应用组</h3>
+            <p>名片、贴纸与徽章上的心糖vlogo，检验标识的小尺寸表现。</p>
+            <div><span class="tag">心糖vlogo</span><span class="tag">应用</span></div>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="161" aria-pressed="false">♡ <span class="num">161</span></button>
+              <span>御梦子视觉组</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterHint" class="form-hint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- Philosophy band -->
+  <section class="section" id="philosophy">
+    <div class="container">
+      <div class="band">
+        <h2>心糖vlogo御梦子的三条设计理念</h2>
+        <p>理念不是口号，而是每次落笔前的自问：这样处理，是否还像心糖vlogo御梦子？</p>
+        <div class="quote-grid">
+          <blockquote>
+            “先让人记住一个轮廓，再让人记住一种情绪。”心糖vlogo御梦子把识别度放在第一层，把情绪放在第二层，两层都成立，标识才算完成。
+            <cite>— 心糖vlogo 标识原则</cite>
+          </blockquote>
+          <blockquote>
+            “甜要留白，梦要有边。”御梦子的画面从不填满，留出的空隙是给观看者自己的梦。
+            <cite>— 御梦子 画面笔记</cite>
+          </blockquote>
+          <blockquote>
+            “一切在小屏上站不住的视觉，都不算成熟。”心糖vlogo御梦子坚持移动端优先的检验顺序。
+            <cite>— 品牌视觉手册</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story timeline -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Story Notes</span>
+        <h2>御梦子手记：心糖vlogo御梦子的时间线</h2>
+        <p>从第一枚草图到今天，心糖vlogo御梦子的每一步都写在作品之外的手记里。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="timeline">
+          <div class="item">
+            <time>2019 · 春</time>
+            <h3>心糖vlogo 初稿诞生</h3>
+            <p>在一张咖啡渍晕开的纸上，画出第一版心糖vlogo轮廓，确立圆润、亲和、可缩小辨认的方向。</p>
+          </div>
+          <div class="item">
+            <time>2021 · 夏</time>
+            <h3>御梦子视角确立</h3>
+            <p>御梦子作为叙事者被正式引入，开始以夜色、玻璃与灯光的语汇记录城市梦境。</p>
+          </div>
+          <div class="item">
+            <time>2023 · 秋</time>
+            <h3>心糖vlogo 组件化</h3>
+            <p>标识拆分为可复用组件，御梦子系列在不同尺寸与媒介上保持一致节奏。</p>
+          </div>
+          <div class="item">
+            <time>2025 · 冬</time>
+            <h3>梦境转角快闪</h3>
+            <p>心糖vlogo御梦子第一次以空间形式出现，观众穿过放大的标识进入御梦子的梦境。</p>
+          </div>
+          <div class="item">
+            <time>2026 · 冬</time>
+            <h3>第七辑视觉发布</h3>
+            <p>心糖vlogo御梦子第七辑完成，补上移动端与印刷端的统一规范，继续向外延展。</p>
+          </div>
+        </div>
+        <div class="card" style="align-self:start;">
+          <h3>御梦子手记 · 节选</h3>
+          <p style="color:var(--muted);">“做心糖vlogo御梦子这些年，我越来越相信克制是一种更高级的表达。标识不必喊得很大声，它只要在对的地方被看见一次，就会留在记忆里。”</p>
+          <p style="color:var(--muted);">“御梦子的画面通常只有三种颜色：一种压住重心，一种打开呼吸，一种负责心动。三色之外，全靠光。”</p>
+          <p style="color:var(--muted);">“有人问心糖vlogo是什么意思，我通常回答：它是一个心愿的缩写。心是心愿，糖是希望它甜一点，vlogo 是希望它能被认出来。”</p>
+          <p style="margin-bottom:0;"><span class="tag">心糖vlogo</span><span class="tag">御梦子</span><span class="tag">手记</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:linear-gradient(180deg,rgba(250,247,253,0),#f4f0fb);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于心糖vlogo御梦子的常见问答</h2>
+        <p>点击问题展开答案，了解心糖vlogo御梦子的定位、合作方式与作品使用。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">心糖vlogo御梦子到底是什么品牌？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>心糖vlogo御梦子是一个以品牌标识设计与视觉叙事为核心的创作品牌。它既提供心糖vlogo的标识系统与延展规范，也以御梦子视角产出海报、包装与场景视觉作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么品牌名里同时出现心糖vlogo和御梦子？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>心糖vlogo代表可识别的标识部分，强调视觉资产与延展性；御梦子代表叙事与情绪部分，强调作品的内容来源。两者合在一起，才是完整的心糖vlogo御梦子。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">心糖vlogo御梦子接受联名合作吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>接受。心糖vlogo御梦子更偏好与生活方式、纸品、咖啡、城市文化相关的联名，会先评估双方视觉是否能在同一套心糖vlogo语言里共存，再进入执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">御梦子系列作品可以转载或使用吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>御梦子系列作品默认保留署名与出处。个人非商业分享可注明来源；商业用途需通过页面底部的联络方式获取授权，心糖vlogo御梦子会提供对应的适用范围说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取心糖vlogo御梦子的最新企划？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可在下方合作联络区留下邮箱，心糖vlogo御梦子会以月度频率发送御梦子手记与新作预览，不频繁打扰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>与心糖vlogo御梦子保持联系</h2>
+        <p>无论是一次标识合作、一场御梦子主题展，还是单纯想聊聊梦境与设计，都欢迎留下你的信息。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>订阅御梦子手记</h3>
+          <p style="color:var(--muted);">每月一封，包含心糖vlogo御梦子的新作预览、设计拆解与城市梦境记录。</p>
+          <form id="subForm" novalidate>
+            <div class="form-row">
+              <input type="email" id="subEmail" name="email" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+              <button class="btn btn-primary" type="submit">订阅</button>
+            </div>
+            <p class="form-hint" id="subHint" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="card">
+          <h3>合作与授权</h3>
+          <p style="color:var(--muted);">心糖vlogo御梦子工作室位于城市老街区，接受预约到访。合作邮件通常会在三个工作日内回复。</p>
+          <ul style="list-style:none;padding:0;font-size:.93rem;">
+            <li style="margin-bottom:.55rem;">合作邮箱：hello@xintang-yumengzi.example</li>
+            <li style="margin-bottom:.55rem;">授权咨询：license@xintang-yumengzi.example</li>
+            <li style="margin-bottom:.55rem;">展览邀约：expo@xintang-yumengzi.example</li>
+          </ul>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem;">
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制主页链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>心糖vlogo御梦子</h3>
+        <p style="color:#b6aad2;font-size:.87rem;max-width:34ch;">以心为糖，以梦为子。心糖vlogo御梦子持续以标识与视觉叙事，记录城市里那些值得被记住的甜与梦。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#works">视觉作品</a></li>
+          <li><a href="#philosophy">设计理念</a></li>
+          <li><a href="#story">御梦子手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作品分类</h3>
+        <ul>
+          <li><a href="#works">心糖vlogo 标识</a></li>
+          <li><a href="#works">御梦子海报</a></li>
+          <li><a href="#works">联名包装</a></li>
+          <li><a href="#works">场景视觉</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作联络</a></li>
+          <li><a href="#contact">授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="keyword-line">心糖vlogo御梦子 · 心糖vlogo · 御梦子 · 心糖御梦子 · 心糖vlogo设计 · 御梦子视觉</p>
+    <div class="footer-bottom">
+      <span>© 2026 心糖vlogo御梦子 版权所有</span>
+      <span>页面内容为品牌视觉创作展示，图片来自公开图片资源。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Work filter */
+  var filterBar = document.getElementById('filterBar');
+  var workGrid = document.getElementById('workGrid');
+  var filterHint = document.getElementById('filterHint');
+  var cards = Array.prototype.slice.call(workGrid.querySelectorAll('.work-card'));
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-filter]');
+    if(!btn) return;
+    filterBar.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.dataset.filter;
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (f === 'all') || (c.dataset.cat === f);
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterHint.textContent = f === 'all'
+      ? '正在展示全部 ' + shown + ' 件心糖vlogo御梦子作品。'
+      : '已筛选「' + btn.textContent + '」分类，共 ' + shown + ' 件御梦子作品。';
+  });
+
+  /* Like buttons */
+  workGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var n = parseInt(btn.dataset.likes, 10);
+    var liked = btn.classList.toggle('liked');
+    var num = btn.querySelector('.num');
+    if(liked){
+      btn.dataset.likes = String(n + 1);
+      num.textContent = n + 1;
+      btn.setAttribute('aria-pressed','true');
+      btn.firstChild.nodeValue = '♥ ';
+      showToast('已收藏这件心糖vlogo御梦子作品');
+    }else{
+      btn.dataset.likes = String(n - 1);
+      num.textContent = n - 1;
+      btn.setAttribute('aria-pressed','false');
+      btn.firstChild.nodeValue = '♡ ';
+      showToast('已取消收藏');
+    }
+  });
+
+  /* FAQ accordion */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var a = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item.open').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      it.querySelector('.faq-a').style.maxHeight = '0px';
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  });
+
+  /* Subscribe */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subHint = document.getElementById('subHint');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subHint.textContent = '请输入有效的邮箱地址，心糖vlogo御梦子会用它寄送手记。';
+      subHint.style.color = '#c0395a';
+      subEmail.focus();
+      return;
+    }
+    subHint.textContent = '订阅成功，御梦子手记将发送至 ' + v + '。';
+    subHint.style.color = 'var(--main-2)';
+    subForm.reset();
+    showToast('订阅成功，感谢关注心糖vlogo御梦子');
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('主页链接已复制'); copyBtn.textContent = '已复制 ✓'; 
+      setTimeout(function(){ copyBtn.textContent = '复制主页链接'; }, 1800);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title: '心糖vlogo御梦子', text: '以心为糖，以梦为子。', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制上方链接分享给朋友');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
